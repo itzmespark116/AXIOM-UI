@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AXIOM · SAMPLE</title>
+
+    <link rel="stylesheet" href="./resources/css/root.css">
+    <link rel="stylesheet" href="./resources/css/base-framed.css">
+    <link rel="stylesheet" href="./resources/css/components/buttons/button.css">
+    <link rel="stylesheet" href="resources/css/components/animations/fail-blink.css">
+    <link rel="stylesheet" href="resources/css/components/animations/warning-blink.css">
+    <link rel="stylesheet" href="resources/css/components/animations/success-blink.css">
+    <link rel="stylesheet" href="./resources/css/pages/livedata/livedata-card-grid.css">
+    <link rel="stylesheet" href="resources/css/pages/livedata/trash-icon.css">
+
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            background: #0d1117;
+            font-family: sans-serif;
+        }
+
+        #spacer {
+            height: 0;
+        }
+
+        #root {
+            padding: 0;
+        }
+
+        main {
+            position: relative;
+            min-height: 100%;
+        }
+
+        /* ------------------------------------------------------------
+           CARD TRASH
+           ------------------------------------------------------------ */
+
+        #card-trash {
+            position: absolute;
+            right: 0;
+            bottom: 0;
+            z-index: 100;
+
+            width: 56px;
+            height: 56px;
+
+            display: grid;
+            place-items: center;
+
+            border: var(--border);
+            border-radius: var(--border-radius-medium);
+
+            background: var(--glass);
+            color: var(--color-mute);
+
+            font-size: 24px;
+
+            opacity: 0.65;
+            pointer-events: none;
+
+            transition:
+                opacity 150ms ease,
+                background 150ms ease,
+                transform 150ms ease;
+        }
+
+        #card-trash.is-drop-target {
+            opacity: 1;
+            color: var(--error);
+            border-color: var(--error);
+            background: color-mix(in srgb, var(--error) 15%, transparent);
+        }
+
+        #card-trash.is-dragging-over {
+            transform: scale(1.08);
+        }
+    </style>
+</head>
+
+<body>
+    <header></header>
+
+    <main>
+        <div id="spacer"></div>
+
+        <div id="root"></div>
+
+        <!-- <div id="card-trash" data-drop-trash aria-label="Drop card here to remove">
+            <img src="resources/icons/trash.svg" class="default">
+            <img src="resources/icons/trash_fill.svg" class="focused">
+        </div> -->
+    </main>
+
+    <script type="module">
+        window.__ready = false;
+
+        const GRID = './resources/js/components/livedata-grid';
+
+        try {
+            const {
+                createGridHandler
+            } = await import(`${GRID}/grid-handler.js`);
+
+            const {
+                registerContentPrinter
+            } = await import(`${GRID}/card-print.js`);
+
+            const {
+                printCustomCardContent
+            } = await import(`${GRID}/custom-card-print.js`);
+
+            registerContentPrinter('custom', printCustomCardContent);
+
+            registerContentPrinter('parameter', (card, { contentEl, setTitle }) => {
+                setTitle('PID ' + card.pid);
+
+                const value = document.createElement('div');
+                value.className = 'val';
+                value.textContent = '--';
+
+                const input = document.createElement('input');
+                input.className = 'probe';
+                input.type = 'text';
+
+                contentEl.append(value, input);
+
+                return {
+                    update: (text) => {
+                        value.textContent = text;
+                    }
+                };
+            });
+
+            const root = document.getElementById('root');
+
+            window.__ld = {
+                commits: [],
+                warns: [],
+                api: null,
+
+                boot(cards, size = {
+                    columns: 12,
+                    rows: 12
+                }) {
+                    this.api?.destroy();
+                    this.commits = [];
+
+                    this.api = createGridHandler({
+                        container: root,
+                        gridSize: size,
+                        cards,
+
+                        onCommit: (nextCards, reason) => {
+                            this.commits.push({
+                                reason,
+                                cards: JSON.parse(JSON.stringify(nextCards))
+                            });
+                        }
+                    });
+
+                    return true;
+                }
+            };
+
+            const originalWarn = console.warn;
+
+            console.warn = (...args) => {
+                window.__ld.warns.push(args.join(' '));
+                originalWarn(...args);
+            };
+
+            const response = await fetch('./resources/data/states.json', {
+                cache: 'no-store'
+            });
+
+            if (!response.ok) {
+                throw new Error(
+                    `Failed to load states.json: HTTP ${response.status}`
+                );
+            }
+
+            const data = await response.json();
+            const cards = data?.states?.livedata;
+
+            if (!Array.isArray(cards)) {
+                throw new Error(
+                    'Invalid states.json: states.livedata must be an array.'
+                );
+            }
+
+            window.__ld.boot(cards);
+
+            window.__ready = true;
+
+        } catch (error) {
+            console.error('[livedata] Initialization failed:', error);
+
+            const message = document.createElement('p');
+
+            message.textContent =
+                `Live Data initialization failed: ${error.message}`;
+
+            message.style.color = 'red';
+
+            document.getElementById('root').appendChild(message);
+        }
+    </script>
+</body>
+
+</html>

@@ -1,0 +1,259 @@
+{
+  "page": {
+    "title": "About",
+    "badge": "AXIOM SYSTEM",
+    "subtitle": "Application information and system details"
+  },
+  "identity": {
+    "name": "AXIOM",
+    "type": "OBD-II Diagnostic Workstation",
+    "icon": "resources/icons/brand.svg",
+    "description": "Next-generation automotive diagnostic workstation engineered for vehicle communication, real-time telemetry streaming, multi-ECU interrogation, and precision diagnostic trouble code analysis on SAE J1979 and ISO 15765-4 vehicle networks.",
+    "version": "v2.4.1",
+    "build": "2026.11.07-REV418",
+    "release_date": "November 2026",
+    "channel": "Stable"
+  },
+  "software": {
+    "section_label": "Diagnostic Workstation Architecture",
+    "title": "About the Software",
+    "summary": "AXIOM is developed specifically for automotive technicians, calibration engineers, and vehicle diagnostic specialists who require deterministic hardware polling, low-latency telemetry visualization, and standards-compliant vehicle interrogation without unnecessary overhead.",
+    "description": "The software operates directly above the vehicle's serial bus layer to coordinate diagnostic requests across standard OBD-II services. Core development priorities emphasize four key operational pillars:",
+    "pillars": [
+      {
+        "number": "01",
+        "title": "Vehicle Diagnostics",
+        "description": "Direct Electronic Control Unit interrogation implementing SAE J1979 Modes $01 through $0A, including pending DTC detection and emissions readiness monitoring."
+      },
+      {
+        "number": "02",
+        "title": "Real-Time Telemetry",
+        "description": "Synchronous high-throughput parameter ID polling with microsecond timing stamps for engine speed, calculated load, ignition timing, and fuel trim circuits."
+      },
+      {
+        "number": "03",
+        "title": "Fault Analysis",
+        "description": "Comprehensive Powertrain (P), Chassis (C), Body (B), and Network (U) diagnostic trouble code isolation with linked freeze frame snapshot examination."
+      },
+      {
+        "number": "04",
+        "title": "Session Management",
+        "description": "Circular buffer recording of diagnostic drive cycles, live replay capability, and deterministic export to industry-standard CSV and JSON telemetry formats."
+      }
+    ]
+  },
+  "capabilities": {
+    "section_label": "Automotive Diagnostic Toolkit",
+    "title": "Core Capabilities",
+    "description": "Integrated hardware communication routines, standards-based diagnostic decoders, and instrument interfaces available within the AXIOM workstation.",
+    "items": [
+      {
+        "badge": "MODE $01",
+        "title": "Live Vehicle Telemetry",
+        "icon": "resources/icons/monitor.svg",
+        "description": "Streams continuous engine parameters including RPM, vehicle velocity, coolant temperature, throttle percentage, and manifold absolute pressure."
+      },
+      {
+        "badge": "MODE $03 / $07",
+        "title": "Diagnostic Trouble Code Scanning",
+        "icon": "resources/icons/warning.svg",
+        "description": "Rapid scan engine identifying active, pending, and permanent diagnostic trouble codes across SAE J2012 Powertrain, Chassis, Body, and Network domains."
+      },
+      {
+        "badge": "MODE $04",
+        "title": "Fault Code Clearing",
+        "icon": "resources/icons/trash.svg",
+        "description": "Safe transmission of Mode 04 clear commands to extinguish Malfunction Indicator Lamps (MIL) and reset emissions readiness system monitors."
+      },
+      {
+        "badge": "MODE $09",
+        "title": "ECU Information",
+        "icon": "resources/icons/license.svg",
+        "description": "Interrogates vehicle control modules to extract Vehicle Identification Number (VIN), Calibration IDs (CALID), and Calibration Verification Numbers (CVN)."
+      },
+      {
+        "badge": "MODE $02",
+        "title": "Freeze Frame Data",
+        "icon": "resources/icons/search.svg",
+        "description": "Retrieves static sensor snapshots recorded by the engine control module at the exact millisecond a diagnostic trouble code condition was confirmed."
+      },
+      {
+        "badge": "CONTINUOUS",
+        "title": "Sensor Monitoring",
+        "icon": "resources/icons/analytics.svg",
+        "description": "Threshold monitoring for oxygen sensors (O2), short/long term fuel trims (STFT/LTFT), mass airflow (MAF), and battery charging voltage levels."
+      },
+      {
+        "badge": "LOGGING",
+        "title": "Diagnostic Session Recording",
+        "icon": "resources/icons/refresh.svg",
+        "description": "Synchronized drive-cycle telemetry logging to structured CSV and JSON outputs for post-trip engineering review and comparative analysis."
+      },
+      {
+        "badge": "INSTRUMENTATION",
+        "title": "Live Data Visualization",
+        "icon": "resources/icons/monitor.svg",
+        "description": "Real-time digital dial gauges, dynamic waveform oscilloscopes, and multi-PID strip charts with configurable scale and refresh rates."
+      }
+    ]
+  },
+  "system_information": {
+    "section_label": "Hardware & Runtime Specifications",
+    "title": "System Information",
+    "copy_button": "Copy System Info",
+    "items": [
+      {
+        "label": "Operating System",
+        "value": "Windows 11 (64-bit)",
+        "id": "sys-val-os"
+      },
+      {
+        "label": "Application Version",
+        "value": "v2.4.1",
+        "id": "sys-val-appver"
+      },
+      {
+        "label": "Build Number",
+        "value": "2026.11.07-REV418",
+        "id": "sys-val-build"
+      },
+      {
+        "label": "Backend Version",
+        "value": "v1.8.4-core (Python OBD / STN Link)",
+        "id": "sys-val-backend"
+      },
+      {
+        "label": "Diagnostic Standard",
+        "value": "OBD-II (SAE J1979 / ISO 15031)",
+        "id": "sys-val-std"
+      },
+      {
+        "label": "Communication Protocol",
+        "value": "ISO 15765-4 (CAN 11-bit / 500 kbaud)",
+        "id": "sys-val-proto"
+      },
+      {
+        "label": "Connected Adapter",
+        "value": "ELM327 v2.2 (STN1110) on COM3",
+        "id": "sys-val-adapter"
+      },
+      {
+        "label": "Application Architecture",
+        "value": "x64 (Chromium Desktop Runtime)",
+        "id": "sys-val-arch"
+      },
+      {
+        "label": "Display Resolution",
+        "value": "1920 × 1080 (24-bit)",
+        "id": "sys-val-display"
+      },
+      {
+        "label": "Hardware Concurrency",
+        "value": "16 Logical Processors",
+        "id": "sys-val-hardware"
+      },
+      {
+        "label": "Serial Link Latency",
+        "value": "14 ms (Round-Trip)",
+        "id": "sys-val-latency"
+      },
+      {
+        "label": "Diagnostic Buffer",
+        "value": "1024 KB Circular FIFO",
+        "id": "sys-val-buffer"
+      }
+    ]
+  },
+  "resources": {
+    "section_label": "Documentation & Maintenance",
+    "title": "Resources & Support",
+    "description": "Access technical documentation, diagnostic standards references, open-source acknowledgements, and release updates.",
+    "items": [
+      {
+        "id": "res-updates",
+        "title": "Check for Updates",
+        "description": "Check whether a newer AXIOM release is available.",
+        "status": "Currently on latest stable release",
+        "icon": "resources/icons/refresh.svg"
+      },
+      {
+        "id": "res-docs",
+        "title": "Documentation",
+        "description": "PID registers, AT command guide, wire setups",
+        "icon": "resources/icons/help.svg"
+      },
+      {
+        "id": "res-issue",
+        "title": "Report an Issue",
+        "description": "Submit bus capture dumps and error telemetry",
+        "icon": "resources/icons/warning.svg"
+      },
+      {
+        "id": "res-contact",
+        "title": "Contact Developer",
+        "description": "Black Filament Studios engineering support",
+        "icon": "resources/icons/account.svg"
+      },
+      {
+        "id": "res-privacy",
+        "title": "Privacy Policy",
+        "description": "Local telemetry isolation and storage rules",
+        "icon": "resources/icons/license.svg"
+      },
+      {
+        "id": "res-terms",
+        "title": "Terms of Use",
+        "description": "Software license agreement & liability limitations",
+        "icon": "resources/icons/brand.svg"
+      },
+      {
+        "id": "res-licenses",
+        "title": "Licenses & Acknowledgements",
+        "description": "Open-source dependencies & SAE protocol notices",
+        "icon": "resources/icons/info.svg"
+      }
+    ]
+  },
+  "developer": {
+    "section_label": "Authorship & Engineering Credits",
+    "title": "Developer Information",
+    "studio": "Black Filament Studios",
+    "team": "Automotive Systems & Diagnostic Engineering Group",
+    "copyright": "© 2026 Black Filament Studios. All rights reserved.",
+    "description": "Precision software engineered for automotive diagnostics, on-board communication analysis, and performance telemetry instrumentation.",
+    "acknowledgements": "Diagnostic parameter definitions comply with specifications published by SAE International (SAE J1979, J2012, J1850) and the International Organization for Standardization (ISO 15765-4, ISO 14230-4, ISO 9141-2). AT command sequence architecture inspired by Elm Electronics ELM327 protocol standards.",
+    "technology_stack": [
+      {
+        "name": "STN-ELM Serial Driver",
+        "detail": "Web Serial API & Driver Interface",
+        "icon": "resources/icons/dev/code.svg"
+      },
+      {
+        "name": "HTML5 Semantic Shell",
+        "detail": "Semantic diagnostic interface",
+        "icon": "resources/icons/dev/html.svg"
+      },
+      {
+        "name": "CSS3 Custom Variables",
+        "detail": "Interface styling and theme variables",
+        "icon": "resources/icons/dev/css.svg"
+      },
+      {
+        "name": "ES6+ Telemetry Engine",
+        "detail": "High-Frequency Event Loop",
+        "icon": "resources/icons/dev/javascript.svg"
+      },
+      {
+        "name": "OBD-II JSON Dictionary",
+        "detail": "SAE J1979 PID and DTC definitions",
+        "icon": "resources/icons/dev/json.svg"
+      }
+    ],
+    "privacy_statement": "Engineered locally with zero tracking scripts, zero remote telemetry collection, and local-first memory buffering for vehicle privacy and offline workshop reliability."
+  },
+  "disclaimer": {
+    "title": "Diagnostic Disclaimer & Workshop Safety Directive",
+    "icon": "resources/icons/warning.svg",
+    "description": "Vehicle diagnostic readings, live telemetry values, and diagnostic trouble code (DTC) interpretations rendered by AXIOM are provided strictly for informational, monitoring, and engineering analysis purposes. Diagnostic readings do not constitute, nor do they substitute for, certified physical vehicle inspection, professional repair, or manufacturer-sanctioned maintenance. Electronic control units can register transient codes caused by auxiliary sensor abnormalities. Always verify mechanical components, consult official OEM service manuals, and follow certified automotive workshop safety practices prior to clearing fault records or undertaking mechanical repairs."
+  }
+}

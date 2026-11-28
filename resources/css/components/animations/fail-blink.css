@@ -1,0 +1,21 @@
+.fail-blink {
+    animation: fail-background-blink 2950ms linear forwards;
+}
+
+@keyframes fail-background-blink {
+    0%, 100% {
+        background-color: var(--action-base-light);
+        filter: none;
+        box-shadow: var(--glass-rim);
+    }
+    16.66%, 50%, 83.33% {
+        background-color: var(--action-fail-strong);
+        filter: var(--glass-blur-dark-xlight);
+        box-shadow: 0 0 24px color-mix(in srgb, var(--action-fail-strong) 18%, transparent), var(--glass-rim);
+    }
+    33.33%, 66.66% {
+        background-color: var(--action-base-light);
+        filter: none;
+        box-shadow: var(--glass-rim);
+    }
+}

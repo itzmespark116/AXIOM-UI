@@ -1,0 +1,62 @@
+/* ------------------------------------------------------------
+   CARD TRASH
+   ------------------------------------------------------------ */
+
+#card-trash {
+    position: absolute;
+    right: 0;
+    bottom: 0;
+    z-index: 100;
+
+    width: 56px;
+    height: 56px;
+
+    display: grid;
+    place-items: center;
+
+    border: var(--border);
+    border-radius: var(--border-radius-medium);
+    background: var(--glass);
+
+    opacity: 0.65;
+    pointer-events: auto;
+
+    transition:
+        opacity 150ms ease,
+        background 150ms ease,
+        transform 150ms ease;
+}
+
+#card-trash img {
+    position: absolute;
+    width: 24px;
+    height: 24px;
+    object-fit: contain;
+    transition: opacity 150ms ease;
+}
+
+#card-trash .default {
+    opacity: 1;
+}
+
+#card-trash .focused {
+    opacity: 0;
+}
+
+#card-trash.is-drop-target {
+    opacity: 1;
+    border-color: var(--error);
+    background: color-mix(in srgb, var(--error) 15%, transparent);
+}
+
+#card-trash.is-drop-target .default {
+    opacity: 0;
+}
+
+#card-trash.is-drop-target .focused {
+    opacity: 1;
+}
+
+#card-trash.is-dragging-over {
+    transform: scale(1.08);
+}

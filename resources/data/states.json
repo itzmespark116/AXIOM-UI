@@ -1,0 +1,43 @@
+{
+  "states": {
+    "username": "user",
+    "account": false,
+    "license": false,
+    "settings": true,
+    "windowed": true,
+    "CONNECTION": "healthy",
+    "REC": "on",
+    "livedata": [
+      {
+        "id": "widget-001",
+        "type": "parameter",
+        "pid": "0C",
+        "x": 1,
+        "y": 1,
+        "width": 3,
+        "height": 2
+      },
+      {
+        "id": "widget-002",
+        "type": "parameter",
+        "pid": "0D",
+        "x": 4,
+        "y": 1,
+        "width": 3,
+        "height": 2
+      },
+      {
+        "id": "widget-003",
+        "type": "custom",
+        "x": 7,
+        "y": 1,
+        "width": 3,
+        "height": 2,
+        "content": {
+          "title": "Custom Card",
+          "text": "Custom content"
+        }
+      }
+    ]
+  }
+}

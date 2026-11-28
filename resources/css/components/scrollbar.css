@@ -1,0 +1,32 @@
+/* Chrome, Edge, Safari and Opera */
+main::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+main::-webkit-scrollbar-track {
+  background-color: #000000;
+  border-radius: 99px;
+}
+
+main::-webkit-scrollbar-thumb {
+  background-color: #000000;
+  border-radius: 99px;
+  min-height: 20px;
+  min-width: 20px;
+  box-shadow: inset 0 0 0 1px #000000, 0 0 3px rgba(0, 106, 255, 0.65);
+}
+main::-webkit-scrollbar-thumb:hover { background-color: #000000; }
+main::-webkit-scrollbar-thumb:active { background-color: #ffffff; }
+
+main::-webkit-scrollbar-corner { background-color: #000000; }
+main::-webkit-scrollbar-button { display: none; }
+
+/* Firefox: only a thumb and track colour and a width keyword. Kept inside @supports,
+   because Chrome and Edge 121+ ignore all the rules above once scrollbar-color is set. */
+@supports not selector(::-webkit-scrollbar) {
+  main {
+    scrollbar-width: thin;
+    scrollbar-color: #000000 #000000;
+  }
+}

@@ -1,0 +1,75 @@
+nav { display: flex; gap: var(--gap-small);}
+nav, nav * { transition: var(--hover-transition); -webkit-user-drag: none; -webkit-user-select: none; user-select: none;}
+nav div { display: flex; gap: var(--gap-xsmall);}
+
+.icon {
+    height: 36px;
+    width: 36px;
+    background: var(--glass);
+    border-radius: var(--border-radius-pill);
+    corner-shape: round;
+    box-shadow: var(--glass-rim);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border: 0.1px solid var(--color-mute);
+    position: relative;
+    padding: 0;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+    display: flex;
+}
+
+.icon img {
+    position: absolute;
+    height: 74%;
+    width: auto;
+    -webkit-user-drag: none;
+    -webkit-user-select: none;
+    user-select: none;
+    position: absolute;
+    z-index: 0;
+    pointer-events: none;
+    margin: 0;
+}
+
+.icon:hover { transform: scale(1.03);}
+.icon:active { transform: scale(0.98);}
+
+.icon.off .on, .icon.off .on-hover { display: block; z-index: 100;}
+.icon .on { opacity: 1; z-index: 100;}
+.icon .on-hover { opacity: 0; z-index: 0;}
+.icon .off, .icon .off-hover { opacity: 0; display: none; z-index: 0;}
+.icon:hover .on-hover { opacity: 1; z-index: 100;}
+.icon:hover .on { opacity: 0; z-index: 0;}
+
+.icon.off .off, .icon.off .off-hover { display: block; z-index: 100;}
+.icon.off .off { opacity: 1; z-index: 100;}
+.icon.off .off-hover { opacity: 0; z-index: 0;}
+.icon.off .on, .icon.off .on-hover { opacity: 0; display: none;}
+.icon.off:hover .off-hover { opacity: 1; z-index: 100;}
+.icon.off:hover .off { opacity: 0; z-index: 0;}
+
+.icon.critical:active { background: var(--action-fail); border: 0.1px solid var(--error); filter: drop-shadow(0 0 4px var(--action-fail));}
+/* .icon.critical:hover { background: var(--action-fail-light); border: 0.1px solid var(--error); filter: drop-shadow(0 0 4px var(--action-fail));} */
+.icon.healthy:active { background: var(--action-success); border: 0.1px solid var(--action-success); filter: drop-shadow(0 0 4px var(--action-success));}
+/* .icon.healthy:hover { background: var(--action-success-light); border: 0.1px solid var(--success); filter: drop-shadow(0 0 4px var(--action-success));} */
+.icon.warning:active { background: var(--action-warning); border: 0.1px solid var(--action-warning); filter: drop-shadow(0 0 4px var(--action-warning));}
+/* .icon.warning:hover { background: var(--action-warning-light); border: 0.1px solid var(--warning); filter: drop-shadow(0 0 4px var(--action-warning));} */
+
+.icon.critical-sensitive:active { background: var(--action-fail); border: 0.1px solid var(--error); filter: drop-shadow(0 0 4px var(--action-fail));}
+.icon.critical-sensitive:hover { background: var(--action-fail-light); border: 0.1px solid var(--error); filter: drop-shadow(0 0 4px var(--action-fail));}
+.icon.healthy-sensitive:active { background: var(--action-success); border: 0.1px solid var(--action-success); filter: drop-shadow(0 0 4px var(--action-success));}
+.icon.healthy-sensitive:hover { background: var(--action-success-light); border: 0.1px solid var(--success); filter: drop-shadow(0 0 4px var(--action-success));}
+.icon.warning-sensitive:active { background: var(--action-warning); border: 0.1px solid var(--action-warning); filter: drop-shadow(0 0 4px var(--action-warning));}
+.icon.warning-sensitive:hover { background: var(--action-warning-light); border: 0.1px solid var(--warning); filter: drop-shadow(0 0 4px var(--action-warning));}
+
+.icon.tilt:hover img { transform: rotate(135deg);}
+.icon.rotate180:hover img { transform: rotate(180deg);}
+.icon.rotate:hover img { transform: rotate(360deg);}
+
+.icon.slide .on { transform: translateX(16%); }
+.icon.slide .on-hover { transform: translateX(130%); }
+.icon.slide:hover .on { transform: translateX(-130%); }
+.icon.slide:hover .on-hover { transform: translate(16%); }

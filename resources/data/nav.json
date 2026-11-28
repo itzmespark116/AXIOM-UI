@@ -1,0 +1,193 @@
+{
+  "nav": {
+    "iconBase": "resources/icons/",
+    "window": {
+      "restoreScale": 0.8
+    },
+    "sections": [
+      {
+        "class": "nav",
+        "items": [
+          {
+            "id": "back",
+            "label": "Navigate Back",
+            "classes": [
+              "slide"
+            ],
+            "icons": {
+              "on": "arrow_back.svg",
+              "on-hover": "arrow_back.svg"
+            }
+          },
+          {
+            "id": "home",
+            "label": "Navigate Home/Dashboard",
+            "icons": {
+              "on": "home.svg",
+              "on-hover": "home_fill.svg"
+            }
+          },
+          {
+            "id": "refresh",
+            "label": "Navigate - Refresh",
+            "classes": [
+              "rotate"
+            ],
+            "icons": {
+              "on": "refresh.svg",
+              "on-hover": "refresh.svg"
+            }
+          }
+        ]
+      },
+      {
+        "class": "pages",
+        "items": [
+          {
+            "id": "info",
+            "label": "Vehicle Info",
+            "icons": {
+              "on": "info.svg",
+              "on-hover": "info_fill.svg"
+            }
+          },
+          {
+            "id": "live-data",
+            "label": "Vehicle Live Data",
+            "icons": {
+              "on": "monitor.svg",
+              "on-hover": "monitor.svg"
+            }
+          },
+          {
+            "id": "dtc",
+            "label": "Vehicle DTC",
+            "icons": {
+              "on": "diagnostics.svg",
+              "on-hover": "diagnostics_fill.svg"
+            }
+          },
+          {
+            "id": "help",
+            "label": "Help & Software Info",
+            "icons": {
+              "on": "help.svg",
+              "on-hover": "help_fill.svg"
+            }
+          },
+          {
+            "id": "obd",
+            "label": "OBD connection",
+            "classes": [
+              "rotate180"
+            ],
+            "icons": {
+              "on": "sync.svg",
+              "on-hover": "sync.svg"
+            }
+          },
+          {
+            "id": "settings",
+            "label": "Settings",
+            "classes": [
+              "tilt"
+            ],
+            "state": "settings",
+            "icons": {
+              "on": "settings.svg",
+              "on-hover": "settings_fill.svg",
+              "off": "settings.svg",
+              "off-hover": "settings_fill.svg"
+            }
+          }
+        ]
+      },
+      {
+        "class": "user",
+        "items": [
+          {
+            "id": "license",
+            "label": "License Status + Navigation",
+            "state": "license",
+            "onClasses": [
+              "healthy"
+            ],
+            "offClasses": [
+              "critical"
+            ],
+            "icons": {
+              "on": "license.svg",
+              "on-hover": "license_fill.svg",
+              "off": "license-off.svg",
+              "off-hover": "license-off_fill.svg"
+            }
+          },
+          {
+            "id": "account",
+            "label": "Account Status + Navigation",
+            "state": "account",
+            "icons": {
+              "on": "account.svg",
+              "on-hover": "account_fill.svg",
+              "off": "account-off.svg",
+              "off-hover": "account-off_fill.svg"
+            }
+          }
+        ]
+      },
+      {
+        "class": "window-controls",
+        "label": "Window Controls",
+        "items": [
+          {
+            "id": "minimize",
+            "classes": [
+              "warning-sensitive"
+            ],
+            "icons": {
+              "on": "win-ctrl-minimize.svg",
+              "on-hover": "win-ctrl-minimize.svg"
+            },
+            "action": "minimize"
+          },
+          {
+            "id": "maximize",
+            "classes": [
+              "warning-sensitive"
+            ],
+            "icons": {
+              "on": "win-ctrl-resize.svg",
+              "on-hover": "win-ctrl-resize.svg"
+            },
+            "action": "maximize"
+          },
+          {
+            "id": "fullscreen",
+            "classes": [
+              "healthy-sensitive rotate180"
+            ],
+            "state": "windowed",
+            "icons": {
+              "on": "win-ctrl-fullscreen.svg",
+              "on-hover": "win-ctrl-fullscreen.svg",
+              "off": "win-ctrl-fullscreen_exit.svg",
+              "off-hover": "win-ctrl-fullscreen_exit.svg"
+            },
+            "action": "fullscreen"
+          },
+          {
+            "id": "close",
+            "classes": [
+              "critical-sensitive rotate180"
+            ],
+            "icons": {
+              "on": "win-ctrl-close.svg",
+              "on-hover": "win-ctrl-close.svg"
+            },
+            "action": "close"
+          }
+        ]
+      }
+    ]
+  }
+}

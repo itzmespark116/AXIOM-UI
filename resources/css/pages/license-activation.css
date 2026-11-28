@@ -1,0 +1,101 @@
+main {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+div.license {
+    display: flex;
+    justify-items: center;
+    align-content: center;
+    gap: var(--gap-small);
+    width: 100%;
+    max-width: 1350px;
+    height: 100%;
+    max-height: 400px;
+    padding: var(--padding-medium);
+    border: 1px solid var(--action-fail);
+    border-radius: var(--border-radius-xlarge);
+    background: var(--action-base-light);
+    -webkit-backdrop-filter: var(--glass-blur-dark);
+    backdrop-filter: var(--glass-blur-dark);
+    box-shadow: var(--glass-rim);
+    position: absolute;
+    z-index: 99;
+    top: 50%;
+    left: 50%;
+    transform: translateY(-50%) translateX(-50%);
+}
+
+.license,
+.license * {
+    -webkit-user-drag: none;
+    -webkit-user-select: none;
+    user-select: none;
+}
+
+div img {
+    place-items: center;
+    height: 62%;
+    width: auto;
+    align-self: center;
+}
+
+div .field {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-self: center;
+    justify-self: center;
+    gap: var(--gap-small);
+    height: 100%;
+    width: 100%;
+    padding-left: var(--padding-small);
+}
+
+div .field h2 {
+    width: 100%;
+    font-size: var(--font-xlarge);
+    justify-self: flex-start;
+    align-self: flex-start;
+    font-weight: var(--font-weight-light);
+    text-transform: uppercase;
+    border-bottom: var(--border);
+    border-image: var(--splitter) 1;
+    padding: var(--padding-xsmall);
+    margin-bottom: var(--margin-small);
+}
+
+div .field input {
+    /* height: 3rem; */
+    width: 100%;
+    padding: calc((var(--padding-xsmall) + var(--padding-small)) * 0.4);
+    border: 0.1px solid var(--color-mute);
+    border-radius: var(--border-radius-pill);
+    corner-shape: squircle;
+    background: var(--glass);
+    box-shadow: var(--glass-rim);
+    font-size: var(--font-medium);
+    font-family: Consolas, 'Courier New', monospace;
+    font-variant-numeric: tabular-nums;
+    letter-spacing: 0.1ch;
+}
+
+div .field .wrapper {
+    display: flex;
+    justify-content: space-between;
+    padding: 0 var(--padding-xsmall);
+}
+
+div .field .wrapper button {
+    text-transform: uppercase;
+    letter-spacing: 0.1ch;
+}
+
+div .field .wrapper span pre {
+    margin-left: var(--padding-xsmall);
+    color: var(--color-mute);
+    border: var(--border);
+    border-radius: var(--border-radius-small);
+    padding: 0 5px;
+}

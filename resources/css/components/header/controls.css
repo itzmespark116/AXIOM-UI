@@ -1,0 +1,18 @@
+/* Connection Status */
+
+nav .info button span {
+    line-height: 0;
+    text-transform: uppercase;
+}
+
+/* Record Toggle */
+
+nav .info button {
+    font-family: "Noto Sans Mono", monospace;
+    text-transform: uppercase;
+    font-variant-numeric: tabular-nums;
+    font-feature-settings: "tnum" 1;
+    width: 70px;
+    transition: 0.2s ease;
+}
+

@@ -1,0 +1,52 @@
+.intro {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+    height: 100dvh;
+    width: 100vw;
+    width: 100dvw;
+    background: var(--glass-drop);
+    backdrop-filter: blur(3px);
+}
+
+
+
+.intro {
+    display: none;
+    opacity: 0;
+}
+
+.intro.active {
+    display: flex;
+    opacity: 1;
+}
+
+.intro img {
+    height: 40vh;
+    width: auto;
+    opacity: 0;
+    justify-self: center;
+    align-self: center;
+    animation: intro-fade-in 0.8s ease-in-out forwards;
+}
+
+@keyframes intro-fade-in {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}
+
+main {
+    display: none;
+    opacity: 0;
+}
+
+main.active {
+    display: block;
+    animation: iframe-fade-in 0.8s ease-in forwards;
+}
+
+@keyframes iframe-fade-in {
+    from { opacity: 0; }
+    to { opacity: 1; }
+}

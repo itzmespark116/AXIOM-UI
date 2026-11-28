@@ -1,0 +1,40 @@
+button {
+    height: auto;
+    padding: var(--padding-xsmall) var(--padding-small);
+    background: var(--glass);
+    -webkit-backdrop-filter: var(--glass-blur-dark);
+    backdrop-filter: var(--glass-blur-light);
+    border: 0.1px solid var(--color-mute);
+    border-radius: var(--border-radius-pill);
+    corner-shape: squircle;
+    box-shadow: var(--glass-rim);
+    font-size: var(--font-medium);
+    transition: var(--hover-transition);
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+}
+
+button:hover {transform: scale(1.01);}
+button:active {transform: scale(0.99); background: var(--theme)}
+
+button.primary { background: var(--theme)}
+button.secondary:active { background: var(--glass)}
+
+button.danger-sensitive:hover { background:  var(--action-fail-light);}
+button.danger-sensitive:active { background: var(--action-fail-strong);}
+button.danger:active { background: var(--action-fail);}
+
+button.warn-sensitive:hover { background:  var(--action-warn-light);}
+button.warn-sensitive:active { background: var(--action-warn-strong);}
+button.warn:active { background: var(--action-warn);}
+
+button.safe-sensitive:hover { background:  var(--action-success-light);}
+button.safe-sensitive:active { background: var(--action-success-strong);}
+button.safe:active { background: var(--action-success);}
+
+button img {
+    height: var(--font-medium);
+    width: auto;
+    margin-right: 5px;
+}

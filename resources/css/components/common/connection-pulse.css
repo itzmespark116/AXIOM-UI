@@ -1,0 +1,74 @@
+button .dot {
+    height: 10px;
+    width: 10px;
+    border: 0.0125rem solid var(--color-mute);
+    border-radius: 50%;
+    corner-shape: round;
+    justify-self: center;
+    box-shadow: var(--glow);
+    animation: connection-pulse 1.8s ease-in-out infinite;
+}
+
+button .dot.on {
+    border-color: var(--success);
+    background: var(--success);
+    color: var(--success);
+    box-shadow: var(--glow);
+}
+
+button .dot.warn {
+    border-color: var(--warning);
+    background: var(--warning);
+    color: var(--warning);
+    box-shadow: var(--glow);
+}
+
+button .dot.off {
+    border-color: var(--error);
+    background: var(--error);
+    color: var(--error);
+    box-shadow: var(--glow);
+}
+
+button .state {
+    line-height: 0;
+    text-transform: uppercase;
+}
+
+button .dot.active {
+    border-color: var(--error);
+    background: var(--error);
+    color: var(--error);
+    box-shadow: var(--glow);
+    animation: 
+        connection-pulse 1.8s ease-in-out infinite,
+        switchback-red-green 3.6s ease-in-out infinite;
+}
+
+
+@keyframes connection-pulse {
+
+    0%,
+    100% {
+        opacity: 1;
+        transform: scale(1);
+    }
+
+    50% {
+        opacity: 0.55;
+        transform: scale(0.92);
+    }
+}
+
+@keyframes switchback-red-green {
+    0%, 100% {
+        border-color: var(--error);
+        background: var(--error);
+        color: var(--error);
+    }
+    50% {
+        border-color: var(--warning);
+        background: var(--warning);
+        color: var(--warning);
+    }
+}

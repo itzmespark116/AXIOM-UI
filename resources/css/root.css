@@ -1,0 +1,259 @@
+:root {
+    --theme: #39055c;
+    /* --theme: rgb(17, 0, 78); */
+    --theme-color: color-mix(in srgb, var(--theme) 25%, var(--color));
+    --theme-accent: color-mix(in srgb, var(--theme) 48%, var(--base-opp));
+    --theme-accent-bright: color-mix(in srgb, var(--theme) 60%, #d8b4fe);
+    --theme-accent-soft: color-mix(in srgb, var(--theme) 22%, transparent);
+    --theme-accent-tint: color-mix(in srgb, var(--theme) 12%, transparent);
+    --theme-accent-border: color-mix(in srgb, var(--theme) 45%, rgba(255, 255, 255, 0.2));
+    --theme-accent-glow: color-mix(in srgb, var(--theme) 70%, var(--base-opp));
+    --success: #40ff00;
+    --warning: #f59e0b;
+    --error: #ff0000;
+
+    --intro-dur: 2s;
+    --animation-duration: 3s;
+
+    --monitor-amber: var(--warning);
+    --dots: rgba(255, 255, 255, 0.1);
+    --dot-spacing: 22px;
+    --dot-size: 1.2px;
+    --background: radial-gradient(circle at top, var(--theme), var(--base) 70%);
+    --opp_base: var(--base-opp);
+
+    --gap-xsmall: 0.5rem;
+    --gap-small: clamp(0.875rem, 1.8vw, 1.5rem);
+    --gap-medium: clamp(1.75rem, 5vw, 3rem);
+    --gap-large: clamp(2rem, 4vw, 4rem);
+    --gap-xlarge: clamp(5rem, 7vw, 8rem);
+
+    --padding-xsmall: 0.625rem;
+    --padding-small: clamp(1rem, 2.2vw, 1.75rem);
+    --padding-medium: clamp(1.5rem, 5vw, 3.75rem);
+    --padding-large: clamp(2rem, 6vw, 5rem);
+
+    --margin-small: 0.375rem;
+    --margin-medium: clamp(2rem, 5vw, 3.5rem);
+    --margin-large: clamp(2.5rem, 7vw, 4rem);
+
+    --font-xsmall: 8px;
+    --font-small: 0.9rem;
+    --font-medium: clamp(1rem, 1.2vw, 1.15rem);
+    --font-large: clamp(1rem, 2vw, 1.8rem);
+    --font-xlarge: clamp(2rem, 4vw, 3.2rem);
+
+    --font-weight-light: 300;
+    --font-weight-medium: 500;
+    --font-weight-large: 700;
+
+    --splitter: linear-gradient(90deg, transparent, var(--color) 3% 95%, transparent);
+    --splitter-light: linear-gradient(90deg, transparent, var(--color-mute) 3% 95%, transparent);
+    --border-radius-small: 4px;
+    --border-radius-medium: 8px;
+    --border-radius-large: 16px;
+    --border-radius-xlarge: 32px;
+    --border-radius-pill: 9999px;
+    --hover-transition: 0.3s;
+
+    --header-height: clamp(48px, 8vh, 100px);
+    --sub-header-height: clamp(105px, 9vh, 150px);
+
+    --glass: rgba(255, 255, 255, 0.06);
+    --glass-strong: rgba(24, 24, 28, 0.82);
+    --glass-edge: inset 0 1px 0 rgba(255, 255, 255, 0.08);
+    --glass-drop: 0 8px 24px -8px rgba(0, 0, 0, 0.55);
+    --glass-blur: blur(14px) saturate(140%);
+    --glass-blur-light: blur(4px) saturate(140%);
+    --glass-blur-dark-xlight: blur(1px) saturate(100%);
+    --glass-blur-dark: blur(3px) saturate(100%);
+    --glass-rim: 0 0 8px rgba(0, 0, 0, .015),
+        0 2px 6px rgba(0, 0, 0, .04),
+        inset 3px 3px .5px -3.5px rgba(255, 255, 255, .045),
+        inset -3px -3px .5px -3.5px rgba(255, 255, 255, .425),
+        inset 1px 1px 1px -.5px rgba(255, 255, 255, .3),
+        inset -1px -1px 1px -.5px rgba(255, 255, 255, .3),
+        inset 0 0 6px 6px rgba(255, 255, 255, .06),
+        inset 0 0 2px 2px rgba(255, 255, 255, .03),
+        0 0 12px rgba(0, 0, 0, .075);
+
+    --glow-none: 
+        0 0 1px color-mix(in srgb, currentColor 80%, transparent),
+        0 0 2px color-mix(in srgb, currentColor 60%, transparent),
+        0 0 3px color-mix(in srgb, currentColor 35%, transparent);
+    --glow-light:
+        0 0 3px color-mix(in srgb, currentColor 80%, transparent),
+        0 0 12px color-mix(in srgb, currentColor 60%, transparent),
+        0 0 38px color-mix(in srgb, currentColor 35%, transparent);
+
+    --glow:
+        0 0 5px color-mix(in srgb, currentColor 90%, transparent),
+        0 0 14px color-mix(in srgb, currentColor 70%, transparent),
+        0 0 30px color-mix(in srgb, currentColor 45%, transparent);
+
+    --glow-active:
+        0 0 8px color-mix(in srgb, currentColor 100%, transparent),
+        0 0 24px color-mix(in srgb, currentColor 85%, transparent),
+        0 0 55px color-mix(in srgb, currentColor 65%, transparent);
+
+    --body-margin: 30px;
+    --main-margin: 15px;
+    --panel-padding: 18px;
+    --text-spacing: 5px;
+    --padding: 8px;
+    --monitor-border: var(--color-mute);
+    --monitor-muted: var(--color-mute);
+    --monitor-accent: var(--base-opp);
+    --monitor-blue: #70d7ff;
+    --monitor-green: #84e2a8;
+    --dashboard-card-min: 12.1875rem;
+    --z-grid-card-hover: 3;
+    --card-glow-duration: 0.6s;
+    --card-glow-size: 1rem;
+    --card-glow-color: color-mix(in srgb, var(--theme) 36%, var(--base-opp));
+    --card-hover-lift: -0.125rem;
+    --card-motion-easing: cubic-bezier(0.22, 1, 0.36, 1);
+    --debug: var(--monitor-border);
+    --debug-bg: var(--glass-strong);
+
+    --action-base: color-mix(in srgb, var(--theme) 13%, transparent);
+    --action-base-light: color-mix(in srgb, var(--theme) 5%, transparent);
+    --action-base-strong: color-mix(in srgb, var(--theme) 22%, transparent);
+
+    --action-fail: color-mix(in srgb, var(--error) 13%, transparent);
+    --action-fail-light: color-mix(in srgb, var(--error) 5%, transparent);
+    --action-fail-strong: color-mix(in srgb, var(--error) 22%, transparent);
+
+    --action-success: color-mix(in srgb, var(--success) 13%, transparent);
+    --action-success-light: color-mix(in srgb, var(--success) 10%, transparent);
+    --action-success-strong: color-mix(in srgb, var(--success) 22%, transparent);
+
+    --action-warning: color-mix(in srgb, var(--warning) 13%, transparent);
+    --action-warning-light: color-mix(in srgb, var(--warning) 10%, transparent);
+    --action-warning-strong: color-mix(in srgb, var(--warning) 22%, transparent);
+}
+
+:root,
+:root.dark {
+    color-scheme: dark;
+    --base: #000;
+    --base-opp: #fff;
+    --color: #f4f5f8;
+    --color-mute: #9ca3af;
+    --border: 0.2px solid #55555555;
+}
+
+:root.light {
+    color-scheme: light;
+    --base: #fff;
+    --base-opp: #000;
+    --color: #0f172a;
+    --color-mute: #475569;
+    --border: 0.2px solid #55555555;
+    --glass: rgba(255, 255, 255, 0.7);
+    --glass-strong: rgba(255, 255, 255, 0.92);
+    --glass-edge: inset 0 1px 0 rgba(255, 255, 255, 0.9);
+    --glass-drop: 0 8px 24px -8px rgba(15, 23, 42, 0.18);
+    --glass-rim: 0 0 6px rgba(0, 0, 0, .015), 0 2px 6px rgba(0, 0, 0, .04),
+        inset 3px 3px .5px -3px rgba(0, 0, 0, .45), inset -3px -3px .5px -3px rgba(0, 0, 0, .425),
+        inset 1px 1px 1px -.5px rgba(0, 0, 0, .3), inset -1px -1px 1px -.5px rgba(0, 0, 0, .3),
+        inset 0 0 6px 6px rgba(0, 0, 0, .06), inset 0 0 2px 2px rgba(0, 0, 0, .03),
+        0 0 12px rgba(255, 255, 255, .075);
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+    color: var(--color);
+    /* corner-shape: squircle; */
+}
+
+div { corner-shape: squircle;}
+
+:root {
+    /* Existing instrument and monitor colors centralized for reuse. */
+    --palette-00f8f097e1: #f34253;
+    --palette-02613f6961: rgba(161, 190, 205, 0.23);
+    --palette-0ae95da42a: #89d3ff;
+    --palette-107f8f6308: rgba(94, 193, 255, 0.18);
+    --palette-12f00923ac: rgba(193, 205, 212, 0.65);
+    --palette-146092c7b5: #95aacb;
+    --palette-1d129a64d5: rgba(10, 13, 23, 0.97);
+    --palette-1dad83a4ee: rgba(128, 166, 188, 0.26);
+    --palette-3238a1b244: #a4b3c2;
+    --palette-32f8abe843: rgba(37, 115, 156, 0.09);
+    --palette-3ad2e13c4e: rgba(255, 101, 125, 0.19);
+    --palette-3d661138ca: rgba(220, 241, 255, 0.6);
+    --palette-3f617e061b: rgba(5, 11, 17, 0.65);
+    --palette-415892c8a3: rgba(15, 20, 34, 0.94);
+    --palette-42c8de8572: rgba(42, 110, 155, 0.15);
+    --palette-459be7b6dc: rgba(117, 200, 255, 0.42);
+    --palette-471b63ed32: #8993a9;
+    --palette-486863e5cd: #e8effb;
+    --palette-49d0792da3: #8892a9;
+    --palette-4abb7e8c12: rgba(255, 255, 255, 0.07);
+    --palette-4d650e4b70: #f34756;
+    --palette-4e3e28dd29: #f5f7fc;
+    --palette-559f2a1fe3: rgba(97, 207, 255, 0.09);
+    --palette-55b6913dc8: rgba(155, 190, 211, 0.09);
+    --palette-5611d99156: rgba(0, 0, 0, 0.56);
+    --palette-57a143c64b: rgba(97, 207, 255, 0.7);
+    --palette-5af4a5f53f: #7e899f;
+    --palette-5be16a6c10: #abb5cc;
+    --palette-61866b742a: rgba(69, 78, 151, 0.94);
+    --palette-6190a6c871: rgba(0, 0, 0, 0.4);
+    --palette-6566f5de53: #b9c3d8;
+    --palette-65e55742cb: rgba(178, 191, 219, 0.48);
+    --palette-6d676d802a: #dff3ff;
+    --palette-6eeb7a6e51: rgba(208, 219, 239, 0.8);
+    --palette-7064af6594: #7d89a2;
+    --palette-7222e6dedc: #8c98b2;
+    --palette-7530b0b904: rgba(139, 165, 208, 0.35);
+    --palette-76e2a0ff8e: rgba(0, 0, 0, 0.88);
+    --palette-81ef715e34: #000;
+    --palette-8698c39565: #9ea9c0;
+    --palette-917d90f805: rgba(148, 183, 199, 0.2);
+    --palette-93db3fb652: rgba(125, 190, 255, 0.38);
+    --palette-96ce0e817b: rgba(83, 163, 232, 0.24);
+    --palette-9824a91626: #e5e9ec;
+    --palette-9c40d048fb: #8395a0;
+    --palette-9d14ba326e: rgba(0, 0, 0, 0.52);
+    --palette-9d1988a439: rgba(12, 16, 29, 0.91);
+    --palette-9e4bd8b77a: #929fa8;
+    --palette-a1ac8c1670: rgba(255, 255, 255, 0.035);
+    --palette-a5df42146c: #d3d9dd;
+    --palette-a70919eca5: rgba(0, 0, 0, 0.08);
+    --palette-a7e2381c56: rgba(72, 102, 167, 0.2);
+    --palette-a95460aad3: rgba(0, 0, 0, 0.36);
+    --palette-aa3a3defdc: #e4e9ec;
+    --palette-ad2ba1d2e0: rgba(42, 103, 153, 0.94);
+    --palette-b65f65cd9f: #919bb1;
+    --palette-b728fbd1ce: #b93042;
+    --palette-b8d1555f5e: rgba(161, 178, 207, 0.1);
+    --palette-bc47bfdf23: #8c96ab;
+    --palette-bd318471d8: rgba(127, 170, 223, 0.23);
+    --palette-c0d1b18bf9: #e7ecee;
+    --palette-c3a518489c: #dce2ef;
+    --palette-c3cafc15bf: rgba(184, 203, 215, 0.62);
+    --palette-cd90cdcad5: #7d8c95;
+    --palette-d286584b82: #9daeb9;
+    --palette-d91dcfd606: #b4c3cd;
+    --palette-d93572addd: rgba(83, 163, 232, 0.14);
+    --palette-d9ed6ce915: rgba(3, 10, 15, 0.7);
+    --palette-d9f7ce946a: rgba(145, 177, 195, 0.28);
+    --palette-e08de71387: #fff;
+    --palette-e84a0f4699: rgba(255, 62, 80, 0.78);
+    --palette-e94766c04f: rgba(255, 79, 111, 0.065);
+    --palette-ece8f29286: rgba(255, 99, 125, 0.65);
+    --palette-eec5f79135: rgba(28, 62, 79, 0.32);
+    --palette-f85ba61422: #ff8998;
+    --palette-f91f04be77: rgba(32, 89, 113, 0.16);
+    --palette-faf52da8df: rgba(133, 154, 190, 0.17);
+    --palette-fd2eb21adc: #eef2fa;
+    --palette-fdf91fa414: #fbfcff;
+    --palette-fecdc506b2: #9da9c0;
+    --palette-ff4da56422: #ff637d;
+}
+

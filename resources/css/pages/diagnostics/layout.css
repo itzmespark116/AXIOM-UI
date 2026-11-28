@@ -1,0 +1,41 @@
+.header .info {
+    display: flex;
+    flex-direction: row;
+    gap: var(--gap-large);
+    margin-left: var(--margin-medium);
+    justify-content: flex-start;
+}
+
+.header .statistic {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.header .statistic.danger * {color: var(--error);}
+.header .statistic.warn span {color: var(--warning);}
+.header .statistic.healthy span {color: var(--success);}
+
+.header .statistic span {
+    font-size: var(--font-xlarge);
+    font-family: Consolas, 'Courier New', monospace;
+}
+
+.header .actions {
+    display: grid;
+    place-items: center;
+    grid-template-columns: auto auto auto;
+    gap: var(--gap-xsmall);
+}
+
+.codes {
+    padding-top: calc(var(--sub-header-height) + var(--main-margin));
+    height: calc(100vh - ((var(--body-margin) * 2) + var(--header-height)));
+    width: calc(100vw - (var(--body-margin) * 2));
+    content: ' ';
+    overflow: scroll;
+    position: absolute;
+    bottom: var(--main-margin);
+    /* background: red; */
+}

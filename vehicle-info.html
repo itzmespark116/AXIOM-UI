@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AXIOM · SAMPLE</title>
+
+    <link rel="stylesheet" href="resources/css/root.css">
+    <link rel="stylesheet" href="resources/css/base-framed.css">
+
+    <link rel="stylesheet" href="resources/css/components/buttons/button.css">
+    <link rel="stylesheet" href="resources/css/components/overlays/fade-out/fade-out-top-bottom.css">
+
+    <link rel="stylesheet" href="resources/css/pages/vehicle-info/layout.css">
+    <link rel="stylesheet" href="resources/css/components/sub-header.css">
+
+    <style>
+        .header {
+            grid-template-columns: auto 1fr;
+        }
+    </style>
+
+</head>
+
+<body>
+    <header></header>
+
+    <main>
+        <div class="header">
+            <img src="resources/icons/info.svg">
+            <h2 style="justify-content: flex-start;">Vehicle Info <b>·</b> <i>Vehicle Identification & Technical
+                    Information</i></h2>
+        </div>
+        <div class="content overlay-fade-out-top-bottom">
+            <div class="grid">
+
+                <div id="overview">
+                    <h3>Overview</h3>
+
+                    <div class="statistic">
+                        <h4>Manufacturer</h4>
+                        <span>Manufacturer-Name</span>
+                    </div>
+                    <div class="statistic">
+                        <h4>Model</h4>
+                        <span>Vehicle-Model</span>
+                    </div>
+                    <div class="statistic">
+                        <h4>Model Year</h4>
+                        <span>YYYY</span>
+                    </div>
+                    <div class="statistic">
+                        <h4>Vehicle Variant</h4>
+                        <span>Variant-Name</span>
+                    </div>
+                    <div class="statistic">
+                        <h4>VIN</h4>
+                        <span>XXXXXXXXXXXXXXXXX</span>
+                    </div>
+                    <div class="statistic">
+                        <h4>Fuel Type</h4>
+                        <span>Petrol / Diesel / Hybrid / Electric</span>
+                    </div>
+                    <div class="statistic">
+                        <h4>Engine</h4>
+                        <span>Engine-Description</span>
+                    </div>
+                    <div class="statistic">
+                        <h4>Transmission</h4>
+                        <span>Transmission-Type</span>
+                    </div>
+                </div>
+
+                <div id="identification">
+                    <h3>Identification</h3>
+
+                    <div class="statistic">
+                        <h4>Vehicle Identification Number (Mode 09 PID 02)</h4>
+                        <span>VIN-Value</span>
+                    </div>
+                    <div class="statistic">
+                        <h4>Calibration ID (Mode 09 PID 04)</h4>
+                        <span>CALID-Value</span>
+                    </div>
+                    <div class="statistic">
+                        <h4>Calibration Verification Number (Mode 09 PID 06)</h4>
+                        <span>CVN-Value</span>
+                    </div>
+                    <div class="statistic">
+                        <h4>ECU Name (Mode 09 PID 0A)</h4>
+                        <span>ECU-Name</span>
+                    </div>
+                    <div class="statistic">
+                        <h4>Registration Number</h4>
+                        <span>Registration-Number</span>
+                    </div>
+                    <div class="statistic">
+                        <h4>Vehicle Nickname</h4>
+                        <span>Vehicle-Nickname</span>
+                    </div>
+                </div>
+
+                <div id="specification">
+                    <h3>Specifications</h3>
+
+                    <div class="statistic">
+                        <h4>Engine Configuration</h4>
+                        <span>Inline / V-Type / Boxer / Rotary</span>
+                    </div>
+                    <div class="statistic">
+                        <h4>Cylinder Count</h4>
+                        <span>Number-Of-Cylinders</span>
+                    </div>
+                    <div class="statistic">
+                        <h4>Engine Displacement</h4>
+                        <span>0.0 L / 0000 cc</span>
+                    </div>
+                    <div class="statistic">
+                        <h4>Fuel System</h4>
+                        <span>Fuel-System-Type</span>
+                    </div>
+                    <div class="statistic">
+                        <h4>Engine Aspiration</h4>
+                        <span>Naturally Aspirated / Turbocharged / Supercharged</span>
+                    </div>
+                    <div class="statistic">
+                        <h4>Transmission Type</h4>
+                        <span>Manual / Automatic / CVT / DCT</span>
+                    </div>
+                    <div class="statistic">
+                        <h4>Number of Gears</h4>
+                        <span>Number-Of-Gears</span>
+                    </div>
+                    <div class="statistic">
+                        <h4>Drivetrain</h4>
+                        <span>FWD / RWD / AWD / 4WD</span>
+                    </div>
+                </div>
+
+                <div id="ecu-info">
+                    <h3>ECU Information</h3>
+
+                    <div class="statistic">
+                        <h4>ECU Name</h4>
+                        <span>ECU-Name</span>
+                    </div>
+                    <div class="statistic">
+                        <h4>ECU Address</h4>
+                        <span>0x000</span>
+                    </div>
+                    <div class="statistic">
+                        <h4>Communication Protocol</h4>
+                        <span>ISO-Protocol</span>
+                    </div>
+                    <div class="statistic">
+                        <h4>Calibration ID</h4>
+                        <span>CALID-Value</span>
+                    </div>
+                    <div class="statistic">
+                        <h4>Calibration Verification Number</h4>
+                        <span>CVN-Value</span>
+                    </div>
+                    <div class="statistic">
+                        <h4>Response Status</h4>
+                        <span>Responding / Not Responding</span>
+                    </div>
+                    <div class="statistic">
+                        <h4>Supported Diagnostic Services</h4>
+                        <span>01, 02, 03, 04, 09</span>
+                    </div>
+                </div>
+
+                <div id="compatibility">
+                    <h3>OBD-II Compatibility</h3>
+
+                    <div class="statistic">
+                        <h4>Detected OBD-II Protocol</h4>
+                        <span>ISO 15765-4 CAN</span>
+                    </div>
+                    <div class="statistic">
+                        <h4>CAN ID Format</h4>
+                        <span>11-bit / 29-bit</span>
+                    </div>
+                    <div class="statistic">
+                        <h4>CAN Baud Rate</h4>
+                        <span>500 kbps</span>
+                    </div>
+                    <div class="statistic">
+                        <h4>Connected Adapter</h4>
+                        <span>Adapter-Model</span>
+                    </div>
+                    <div class="statistic">
+                        <h4>Adapter Firmware</h4>
+                        <span>Firmware-Version</span>
+                    </div>
+                    <div class="statistic">
+                        <h4>Responding ECU Count</h4>
+                        <span>0</span>
+                    </div>
+                    <div class="statistic">
+                        <h4>Supported OBD-II Modes</h4>
+                        <span>01, 02, 03, 04, 07, 09, 0A</span>
+                    </div>
+                    <div class="statistic">
+                        <h4>Supported PID Count</h4>
+                        <span>000</span>
+                    </div>
+                    <div class="statistic">
+                        <h4>Communication Status</h4>
+                        <span>Connected / Disconnected</span>
+                    </div>
+                </div>
+
+                <div id="additional-info">
+                    <h3>Additional Information</h3>
+
+                    <div class="statistic">
+                        <h4>Vehicle Nickname</h4>
+                        <span>Vehicle-Nickname</span>
+                    </div>
+                    <div class="statistic">
+                        <h4>Registration Number</h4>
+                        <span>Registration-Number</span>
+                    </div>
+                    <div class="statistic">
+                        <h4>Last Connected</h4>
+                        <span>YYYY-MM-DD HH:MM:SS</span>
+                    </div>
+                    <div class="statistic">
+                        <h4>Last Diagnostic Session</h4>
+                        <span>YYYY-MM-DD HH:MM:SS</span>
+                    </div>
+                    <div class="statistic">
+                        <h4>Total Diagnostic Sessions</h4>
+                        <span>000</span>
+                    </div>
+                    <div class="statistic">
+                        <h4>Vehicle Notes</h4>
+                        <span>Additional-Notes</span>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </main>
+
+
+</body>
+
+</html>

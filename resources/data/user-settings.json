@@ -1,0 +1,9 @@
+{
+  "units": {
+    "bitrate": "kbps"
+  },
+  "livedata-grid-size": {
+    "columns": 12,
+    "rows": 12
+  }
+}

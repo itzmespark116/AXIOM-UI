@@ -1,0 +1,26 @@
+main > .nav {
+    margin: var(--margin-large);
+    display: flex;
+    flex-wrap: wrap;
+    gap: var(--gap-small);
+    width: calc(100% - (var(--margin-large) * 2));
+}
+
+main > .nav > nav {
+    display: flex;
+    flex-wrap: wrap;
+}
+
+main > .nav div button {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: var(--gap-medium);
+    padding: var(--padding-large);
+    border: 0.0125rem solid var(--color-mute);
+    border-radius: var(--border-radius-pill);
+    background: var(--glass);
+    box-shadow: var(--glass-rim);
+    line-height: 10px;
+}
+

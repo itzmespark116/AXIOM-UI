@@ -1,0 +1,8 @@
+.overlay-fade-out-top-bottom {
+    z-index: 100;
+    mask-image: linear-gradient(to bottom,
+            transparent,
+            black 20px,
+            black calc(100% - 32px),
+            transparent);
+}

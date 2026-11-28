@@ -1,0 +1,12 @@
+{
+    "DTC": {
+        "P0300": {
+            "description": "Random/Multiple Cylinder Misfire Detected",
+            "severity": "High"
+        },
+        "P0420": {
+            "description": "Catalyst System Efficiency Below Threshold (Bank 1)",
+            "severity": "Medium"
+        }
+    }
+}

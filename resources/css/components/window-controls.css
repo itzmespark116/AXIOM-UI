@@ -1,0 +1,22 @@
+.window-controls {
+    position: sticky;
+    right: 0;
+    top: 0;
+    backdrop-filter: var(--glass-blur-dark);
+    border-radius: var(--border-radius-pill);
+    corner-shape: round;
+    background: var(--glass-strong);
+}
+
+.window-controls, .window-controls * { z-index: 1000;}
+.window-controls { display: flex; gap: var(--gap-xsmall);}
+.window-controls, .window-controls * { transition: var(--hover-transition); -webkit-user-drag: none; -webkit-user-select: none; user-select: none;}
+
+.window-controls.universal {
+    display: flex;
+    position: absolute;
+    top: 0;
+    right: 0;
+    width: auto;
+    transform: translateX(calc(var(--margin-medium) * -0.4)) translateY(calc(var(--margin-medium) * 0.4));
+}

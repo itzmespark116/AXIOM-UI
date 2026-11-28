@@ -1,0 +1,134 @@
+.port-selector {
+    position: relative;
+    justify-content: space-between;
+    align-items: center;
+    cursor: pointer;
+    display: flex;
+    flex-direction: row;
+    user-select: none;
+    -webkit-user-drag: none;
+    outline: none;
+}
+
+.port-selector .label {
+    text-transform: uppercase;
+    display: flex;
+    align-items: center;
+    gap: 0.35rem;
+    line-height: 10px;
+    pointer-events: none;
+    user-select: none;
+    -webkit-user-drag: none;
+}
+
+.port-selector .label img {
+    height: 10px;
+    width: auto;
+    opacity: 0.8;
+    transform: rotate(-90deg) translateX(1px);
+    transition: transform 0.25s ease, opacity 0.25s ease;
+    user-select: none;
+    -webkit-user-drag: none;
+}
+
+/* Rotate arrow when open */
+.port-selector.open .label img,
+.port-selector:focus-within:not(.closed) .label img {
+    transform: rotate(90deg) translateX(-1px);
+    opacity: 1;
+}
+
+/* Options dropdown container (default: retracted UP) */
+.port-selector .options {
+    position: absolute;
+    top: 100%;
+    right: 0;
+    min-width: 100%;
+    max-height: 685px;
+    overflow-y: auto;
+    margin-top: var(--gap-xsmall);
+    padding: calc(var(--padding-xsmall) / 2);
+    border: 0.0125rem solid var(--color-mute);
+    border-radius: 1rem;
+    background: var(--glass-strong, rgba(24, 24, 28, 0.94));
+    box-shadow: var(--glass-rim), var(--glass-drop);
+    backdrop-filter: var(--glass-blur);
+    -webkit-backdrop-filter: var(--glass-blur);
+    z-index: 9999;
+    opacity: 0;
+    visibility: hidden;
+    pointer-events: none;
+    transform: translateY(-10px);
+    transition: opacity 0.22s cubic-bezier(0.16, 1, 0.3, 1),
+        transform 0.22s cubic-bezier(0.16, 1, 0.3, 1),
+        visibility 0.22s ease;
+    user-select: none;
+    -webkit-user-drag: none;
+}
+
+.port-selector .options::-webkit-scrollbar {
+    display: none;
+}
+
+/* Invisible bridge so hover is not lost crossing the margin gap */
+.port-selector .options::before {
+    content: "";
+    position: absolute;
+    left: -6px;
+    right: -6px;
+    bottom: 100%;
+    height: calc(var(--gap-xsmall) + 6px);
+    background: transparent;
+    pointer-events: auto;
+}
+
+/* Open states: opened via click/focus */
+.port-selector.open .options,
+.port-selector:focus-within:not(.closed):not(:has(.option:active)) .options {
+    display: block;
+    opacity: 1;
+    visibility: visible;
+    pointer-events: auto;
+    transform: translateY(0%);
+}
+
+/* Retract UP state: when closed, option is clicked/active, or blurred */
+.port-selector.closed .options,
+.port-selector:has(.option:active) .options,
+.port-selector:not(.open):not(:focus-within) .options {
+    opacity: 0 !important;
+    visibility: hidden !important;
+    pointer-events: none !important;
+    transform: translateY(-10px) !important;
+}
+
+.port-selector .option {
+    display: block;
+    padding: var(--padding-xsmall);
+    border-radius: var(--border-radius-pill);
+    white-space: nowrap;
+    transition: background 0.18s ease, color 0.18s ease, transform 0.12s ease;
+    cursor: pointer;
+    text-align: center;
+    color: var(--color);
+    user-select: none;
+    -webkit-user-drag: none;
+    pointer-events: auto;
+}
+
+.port-selector .option:hover {
+    background: var(--theme-accent-soft, var(--theme));
+    color: var(--theme-accent, var(--color));
+    box-shadow: var(--glass-rim);
+    -webkit-backdrop-filter: var(--glass-blur-light);
+    backdrop-filter: var(--glass-blur-light);
+    transform: scale(1.02);
+}
+
+.port-selector .option:active,
+.port-selector .option.selected {
+    background: var(--theme-accent-soft, var(--theme));
+    color: var(--theme-accent, var(--theme-color));
+    box-shadow: var(--glass-rim);
+    transform: scale(0.97);
+}

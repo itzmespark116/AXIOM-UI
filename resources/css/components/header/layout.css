@@ -1,0 +1,96 @@
+header {
+    height: var(--header-height);
+    width: 100%;
+    display: grid;
+    grid-template-columns: auto 1fr auto auto;
+    gap: var(--gap-large);
+    align-items: center;
+    padding: 0 var(--body-margin);
+    overflow: visible;
+    overflow-x: scroll;
+    overscroll-behavior-x: smooth;
+    border-bottom: 0.75px solid var(--color-mute);
+    border-image: var(--splitter) 1;
+    -webkit-app-region: drag;
+    position: absolute;
+}
+
+header,
+header * {
+    user-select: none;
+    -webkit-user-drag: none;
+}
+
+header * { -webkit-app-region: no-drag;}
+
+header .brand {
+    display: grid;
+    grid-template-columns: auto auto;
+    align-items: center;
+    column-gap: clamp(1px, 1rem, 1rem);
+}
+
+header .brand img {
+    /* position: relative; */
+    display: block;
+    height: 80%;
+    width: auto;
+    border-radius: 50%;
+    overflow: visible;
+}
+
+header .brand h1 {
+    margin: 0;
+    font-size: clamp(2vh, calc((2rem + 5vh) / 2 + 1vh), 3rem);
+    font-weight: 400;
+    letter-spacing: 0.2ch;
+}
+
+header .controls {
+    display: flex;
+    flex-direction: row-reverse;
+    align-items: center;
+    justify-content: flex-start;
+    gap: var(--gap-xsmall);
+}
+
+header .info {
+    display: flex;
+    flex-direction: row-reverse;
+    align-items: center;
+    justify-content: flex-start;
+    gap: var(--gap-xsmall);
+}
+
+header * button {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    gap: var(--gap-xsmall);
+    padding: var(--padding-xsmall);
+    border: 0.0125rem solid var(--color-mute);
+    border-radius: var(--border-radius-pill);
+    background: var(--glass);
+    box-shadow: var(--glass-rim);
+    line-height: 10px;
+    cursor: pointer;
+}
+
+header * button symbol::before {
+    content: "";
+    position: relative;
+    top: -50%;
+    left: 10%;
+    color: var(--color-mute);
+    opacity: 0.3;
+    height: 24px;
+    border: 0.0125rem solid var(--color-mute);
+    border-radius: var(--border-radius-pill)
+}
+
+body main {
+    height: 100%;
+    width: 100%;
+    padding: 0;
+    display: block;
+}

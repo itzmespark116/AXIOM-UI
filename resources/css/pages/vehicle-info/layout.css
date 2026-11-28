@@ -1,0 +1,52 @@
+.grid {
+    min-height: calc(100vh - (var(--header-height) + var(--sub-header-height) + (var(--body-margin) * 2) + (var(--main-margin) * 2)));
+    display: grid;
+    grid-template-rows: clamp(auto, auto, calc(100vh - (var(--header-height) + var(--sub-header-height) + (var(--body-margin) * 2) + (var(--main-margin) * 2)))) auto;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: var(--gap-small);
+    padding-bottom: var(--padding-small);
+}
+
+.grid > div {
+    border: 0.1px solid var(--color-mute);
+    border-radius: var(--border-radius-large);
+    background: var(--glass);
+    box-shadow: var(--glass-rim);
+    overflow: scroll;
+    scroll-behavior: smooth;
+    padding: var(--padding-xsmall) calc((var(--padding-small) + var(--padding-xsmall)) * 0.5)
+}
+
+.grid div h3 {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: var(--font-large);
+    padding: var(--padding-xsmall) var(--padding-small);
+    text-transform: uppercase;
+    font-weight: var(--font-weight-medium);
+    font-family: 'Courier New', Courier, monospace;
+    text-align: center;
+}
+
+.grid div .statistic {
+    width: 100%;
+    border-top: 0.1px solid var(--color-mute);
+    border-bottom: 0.1px solid var(--color-mute);
+    border-image: var(--splitter-light) 1;
+    display: grid;
+    grid-template-rows: 1fr;
+    grid-template-columns: 2fr 3fr;
+    padding: var(--padding-xsmall);
+    gap: var(--gap-small);
+}
+
+div .statistic h4 {
+    font-weight: var(--font-weight-light);
+    border-right: 0.1px solid var(--color-mute);
+    color: var(--color-mute);
+}
+
+div .statistic span {
+    font-weight: var(--font-weight-medium);
+}

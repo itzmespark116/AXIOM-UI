@@ -1,0 +1,76 @@
+{
+  "modal": {
+    "category_default": "RESOURCE",
+    "title_default": "Documentation",
+    "close_label": "Close",
+    "close_button_aria_label": "Close dialog",
+    "items": {
+      "res-updates": {
+        "category": "SOFTWARE",
+        "title": "Check for Updates",
+        "description": "Check whether a newer AXIOM release is available.",
+        "body": "You are currently on the latest stable release.",
+        "action": {
+          "label": "Close"
+        }
+      },
+      "res-docs": {
+        "category": "SUPPORT",
+        "title": "Documentation",
+        "description": "Find information about PID registers, AT commands, and wiring setups.",
+        "body": "Use the documentation to understand supported parameter IDs, adapter commands, and connection wiring.",
+        "action": {
+          "label": "Close"
+        }
+      },
+      "res-issue": {
+        "category": "SUPPORT",
+        "title": "Report an Issue",
+        "description": "Send diagnostic logs, bus capture files, and error information to help investigate a problem.",
+        "body": "Include the steps that caused the issue and any relevant diagnostic logs or bus captures when reporting a problem.",
+        "action": {
+          "label": "Close"
+        }
+      },
+      "res-contact": {
+        "category": "SUPPORT",
+        "title": "Contact Developer",
+        "description": "Contact Black Filament Studios for engineering and software support.",
+        "body": "For AXIOM engineering and software support, contact Black Filament Studios.",
+        "action": {
+          "label": "Close"
+        }
+      },
+      "res-privacy": {
+        "category": "POLICY",
+        "title": "Privacy Policy",
+        "description": "Learn how AXIOM handles locally stored diagnostic data and telemetry.",
+        "body": "AXIOM is designed for local operation. Diagnostic information is buffered locally, and the software does not use tracking scripts or collect remote telemetry.",
+        "action": {
+          "label": "Close"
+        }
+      },
+      "res-terms": {
+        "category": "POLICY",
+        "title": "Terms of Use",
+        "description": "Review the software licence terms and limitations of liability.",
+        "body": "Use AXIOM as a diagnostic aid. Always verify vehicle conditions independently and follow applicable workshop safety procedures.",
+        "action": {
+          "label": "Close"
+        }
+      },
+      "res-licenses": {
+        "category": "INFORMATION",
+        "title": "Licenses & Acknowledgements",
+        "description": "Review open-source dependencies, third-party acknowledgements, and diagnostic-standard notices.",
+        "body": "AXIOM references diagnostic specifications published by SAE International and ISO. Its AT-command sequence architecture follows the ELM327 protocol standards published by Elm Electronics.",
+        "action": {
+          "label": "Close"
+        }
+      }
+    }
+  },
+  "notifications": {
+    "copied_system_info": "System information copied to clipboard."
+  }
+}

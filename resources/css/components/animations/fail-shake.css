@@ -1,0 +1,38 @@
+.fail-shake {
+    animation: 
+        fail-shake 600ms cubic-bezier(.36, .07, .19, .97) both,
+        fail-background-blink 2950ms linear forwards ;
+}
+
+@keyframes fail-shake {
+    0%, 100% { translate: 0 0; }
+    12% { translate: -8px 0; }
+    24% { translate: 7px 0; }
+    36% { translate: -6px 0; }
+    48% { translate: 5px 0; }
+    60% { translate: -3px 0; }
+    72% { translate: 2px 0; }
+    84% { translate: -1px 0; }
+}
+
+.fail-background {
+    animation: fail-background-blink 2950ms linear infinite;
+}
+
+@keyframes fail-background-blink {
+    0%, 100% {
+        background-color: var(--action-base-light);
+        filter: none;
+        box-shadow: var(--glass-rim);
+    }
+    16.66%, 50%, 83.33% {
+        background-color: var(--action-fail-strong);
+        filter: var(--glass-blur-dark-xlight);
+        box-shadow: 0 0 24px color-mix(in srgb, var(--action-fail-strong) 18%, transparent), var(--glass-rim);
+    }
+    33.33%, 66.66% {
+        background-color: var(--action-base-light);
+        filter: none;
+        box-shadow: var(--glass-rim);
+    }
+}

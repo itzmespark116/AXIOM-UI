@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AXIOM · SAMPLE</title>
+
+    <link rel="stylesheet" href="resources/css/root.css">
+    <link rel="stylesheet" href="resources/css/base-framed.css">
+    <link rel="stylesheet" href="resources/css/components/buttons/button.css">
+    <link rel="stylesheet" href="resources/css/components/overlays/fade-out/fade-out-top-bottom.css">
+    <!-- <link rel="stylesheet" href="resources/css/components/nav-icons.css"> -->
+    <link rel="stylesheet" href="resources/css/pages/diagnostics/layout.css">
+    <link rel="stylesheet" href="resources/css/components/sub-header.css">
+    <link rel="stylesheet" href="resources/css/pages/diagnostics/codes.css">
+
+</head>
+
+<body>
+    <header></header>
+
+    <main>
+        <div class="header">
+
+            <img src="resources/icons/diagnostics.svg">
+            <h2>DTC <b>·</b> <!--i>Vehicle Diagnostics</i--></h2>
+
+            <div class="info" style="justify-content: center;">
+
+                <div class="statistic">
+                    <span>2</span>
+                    <label>Stored</label>
+                </div>
+
+                <div class="statistic">
+                    <span>0</span>
+                    <label>Pending</label>
+                </div>
+
+                <div class="statistic">
+                    <span>0</span>
+                    <label>Permanent</label>
+                </div>
+
+            </div>
+
+            <div class="actions">
+                <button class="button secondary"><img src="resources/icons/export.svg">Export</button>
+                <button class="primary"><img src="resources/icons/refresh.svg">Re-scan</button>
+                <button class="danger-sensitive"><img src="resources/icons/trash.svg">Clear DTCs</button>
+            </div>
+
+        </div>
+
+        <div class="codes overlay-fade-out-top-bottom">
+
+            <div class="code">
+                <h3 id="dtc-code">P004</h3>
+                <span id="dtc-component">Powertrain</span>
+                <span id="dtc-description">Description Description Description Description Description Description
+                    Description Description</span>
+                <div class="dtc-impact">
+                    <label id="status" class="healthy">Confirmed</label>
+                    <label id="severity" class="warn">Passive</label>
+                </div>
+                <span class="occurrence"><b id="occurrence">2</b> <i>detection(s)</i></span>
+
+                <button>
+                    <img src="resources/icons/arrow_forward.svg" class="on">
+                </button>
+            </div>
+
+
+
+        </div>
+
+
+    </main>
+
+</body>
+
+</html>

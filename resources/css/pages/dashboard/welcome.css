@@ -1,0 +1,42 @@
+.welcome {
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    gap: var(--gap-small);
+    margin: 0 var(--margin-large);
+}
+
+.welcome h2 {
+    font-size: 3rem;
+    font-weight: var(--font-weight-light);
+    margin-left: var(--margin-small);
+}
+
+.welcome h2 label {
+    position: relative;
+    display: inline-block;
+    overflow: hidden;
+    max-width: 100%;
+    white-space: nowrap;
+    vertical-align: bottom;
+    color: var(--theme-color);
+    font-size: 3.1rem;
+    font-weight: var(--font-weight-medium);
+    text-shadow: none;
+    border-right: 2px solid var(--theme-color);
+    transition: 2s ease;
+    animation:
+        step-writer 2s ease forwards,
+        text-glow 1.5s ease-in-out 2s forwards;
+}
+
+@keyframes step-writer {
+    0% { max-width: 0;}
+    80% { max-width: 100%; }
+    100% { border-right: 0;}
+}
+
+@keyframes text-glow {
+    0% { text-shadow: var(--glow-none); }
+    100% { text-shadow: var(--glow-light); }
+}
